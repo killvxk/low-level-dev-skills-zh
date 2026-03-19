@@ -1,4 +1,7 @@
-# low-level-dev-skills
+# low-level-dev-skills（中文版）
+
+> **原始项目**：[mohitmishra786/low-level-dev-skills](https://github.com/mohitmishra786/low-level-dev-skills)
+> 本仓库为原项目的中文翻译版本，所有技能内容、代码示例和目录结构与原项目保持一致。
 
 一套精选的 AI 智能体技能集，专注于系统编程（systems programming）和底层编程（low-level programming）——涵盖 C/C++、Rust 和 Zig 工具链。这些技能为编译器、调试器、性能分析器、构建系统、运行时检测工具、底层编程、嵌入式开发、可观测性和 WebAssembly 提供专家级指导。
 
