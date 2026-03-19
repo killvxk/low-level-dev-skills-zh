@@ -1,0 +1,14 @@
+# Claude Code 工作目录
+docs/
+
+# Claude 配置（保留 skills 目录）
+.claude/*
+!.claude/skills/
+
+# CodeMap 图谱
+.codemap/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+*.swp
