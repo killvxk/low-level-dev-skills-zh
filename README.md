@@ -309,6 +309,10 @@ npx skills add mohitmishra786/low-level-dev-skills --skill elf-inspection linker
 4. 在 `references/` 中添加超出 500 行的参考内容
 5. 提交 Pull Request
 
+## 许可证
+
+本项目基于 [mohitmishra786/low-level-dev-skills](https://github.com/mohitmishra786/low-level-dev-skills) 翻译而来，原项目采用 [MIT License](LICENSE)。中文翻译内容同样以 MIT License 发布。
+
 ## 主题标签
 
 `ai-agent-skills` `low-level-programming` `c-cpp-toolchain` `systems-programming` `compilers` `debuggers` `profilers` `build-systems` `rust` `zig` `embedded` `cross-compilation` `ebpf` `webassembly` `freertos` `zephyr` `risc-v`
