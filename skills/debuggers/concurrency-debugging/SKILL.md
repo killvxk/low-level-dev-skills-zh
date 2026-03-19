@@ -1,6 +1,6 @@
 ---
 name: concurrency-debugging
-description: 用于诊断数据竞争和死锁的并发调试技能。适用场景：解读 TSan 竞争报告、使用 GDB 线程检查调试死锁、使用 Helgrind 分析锁顺序图、识别 std::atomic 误用模式，或在 C++ 和 Rust 中推理 happens-before 关系。触发条件：查询数据竞争、TSan 报告、死锁、Helgrind、锁顺序、线程消毒器输出或原子操作顺序问题时激活。
+description: 用于诊断数据竞争和死锁的并发调试技能。适用场景：解读 TSan 竞争报告、使用 GDB 线程检查调试死锁、使用 Helgrind 分析锁顺序图、识别 std::atomic 误用模式，或在 C++ 和 Rust 中推理 happens-before 关系。触发条件：查询数据竞争、TSan 报告、死锁、Helgrind、锁顺序、Thread Sanitizer 输出或原子操作顺序问题时激活。
 ---
 
 # 并发调试
@@ -231,7 +231,7 @@ println!("{}", *counter.lock().unwrap());
 
 ## 相关技能
 
-- 使用 `skills/runtimes/sanitizers` 了解 TSan 构建标志和其他消毒器
+- 使用 `skills/runtimes/sanitizers` 了解 TSan 构建标志和其他 Sanitizer
 - 使用 `skills/profilers/valgrind` 了解 Helgrind 和 Memcheck 集成
 - 使用 `skills/debuggers/gdb` 进行高级 GDB 线程检查
 - 使用 `skills/low-level-programming/memory-model` 了解 C++/Rust 内存顺序理论
