@@ -5,8 +5,7 @@ description: Ninja 构建系统技能。适用场景：诊断 Ninja 构建失败
 
 # Ninja
 
-## 目的
-
+## 用途
 引导开发者将 Ninja 用作构建执行器：诊断失败、控制并行度、从 CMake 生成，以及在需要时理解 `.ninja` 文件格式。
 
 ## 触发场景

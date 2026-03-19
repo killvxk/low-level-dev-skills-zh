@@ -5,8 +5,7 @@ description: Rust 异步内部原理技能，用于理解和调试异步 Rust。
 
 # Rust 异步内部原理
 
-## 目的
-
+## 用途
 引导 agent 深入理解 Rust 异步/await 内部原理：Future trait 与 poll 循环、用于自引用类型的 `Pin`/`Unpin`、tokio 的任务模型、使用 tokio-console 诊断异步调用栈、查找 waker 泄漏，以及常见的 `select!`/`join!` 陷阱。
 
 ## 触发场景

@@ -5,8 +5,7 @@ description: Rust 性能分析技能。适用场景：为 Rust 二进制文件�
 
 # Rust 性能分析
 
-## 目的
-
+## 用途
 引导 agent 进行 Rust 性能分析：通过 cargo-flamegraph 生成火焰图、二进制大小分析、单态化膨胀测量、Criterion 微基准测试，以及解读带有内联 Rust 帧的性能分析结果。
 
 ## 触发场景

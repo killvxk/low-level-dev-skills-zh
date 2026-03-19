@@ -5,8 +5,7 @@ description: Rust unsafe 代码技能，用于系统编程。适用场景：编�
 
 # Rust unsafe
 
-## 目的
-
+## 用途
 指导代理编写、审查和推理 unsafe Rust：哪些操作需要 `unsafe`、如何编写安全抽象、审计模式、常见陷阱，以及何时使用 `unsafe`。
 
 ## 触发场景

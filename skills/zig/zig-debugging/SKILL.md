@@ -5,8 +5,7 @@ description: Zig 调试技能。适用场景：使用 GDB 或 LLDB 调试 Zig �
 
 # Zig 调试
 
-## 目的
-
+## 用途
 指导代理调试 Zig 程序：GDB/LLDB 会话、解读 Zig panic 和错误返回跟踪、`std.debug.print` 日志记录、调试构建配置以及 IDE 集成。
 
 ## 触发场景

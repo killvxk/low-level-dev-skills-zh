@@ -5,8 +5,7 @@ description: LLVM IR 和 pass 流水线技能。适用场景：直接处理 LLVM
 
 # LLVM IR 与工具
 
-## 目的
-
+## 用途
 引导开发者使用 LLVM IR 流水线：生成 IR、用 `opt` 运行优化 pass、用 `llc` 降级为汇编，以及检查 IR 以用于调试或性能工作。
 
 ## 触发场景

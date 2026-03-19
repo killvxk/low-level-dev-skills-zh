@@ -5,8 +5,7 @@ description: C/C++ 代码库静态分析技能。适用场景：加固代码质�
 
 # 静态分析（Static Analysis）
 
-## 目的
-
+## 用途
 引导开发者为 C/C++ 选择、运行和分类静态分析工具——clang-tidy、cppcheck 和 scan-build——包括抑制策略和 CI 集成。
 
 ## 触发场景

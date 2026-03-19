@@ -5,8 +5,7 @@ description: Rust 安全技能，涵盖供应链安全与内存安全开发。�
 
 # Rust 安全
 
-## 目的
-
+## 用途
 引导 agent 进行 Rust 安全实践：使用 cargo-audit 审计依赖项、使用 cargo-deny 执行策略、RUSTSEC 公告数据库、FFI 的内存安全模式，以及将模糊测试与 Miri 结合用于安全审查。
 
 ## 触发场景

@@ -5,8 +5,7 @@ description: Zig 测试技能，用于编写和运行测试。适用场景：使
 
 # Zig 测试
 
-## 目的
-
+## 用途
 指导代理使用 Zig 的测试系统：`zig build test` 和 `zig test`、comptime 测试模式、测试过滤器、用于泄漏检测的测试分配器，以及 Zig 0.14 中引入的内置模糊测试。
 
 ## 触发场景

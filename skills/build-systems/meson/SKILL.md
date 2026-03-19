@@ -5,8 +5,7 @@ description: Meson 构建系统技能，适用于 C/C++ 项目。适用场景：
 
 # Meson
 
-## 目的
-
+## 用途
 引导开发者完成 Meson 项目搭建、构建配置、wrap 依赖系统及交叉编译——覆盖 GLib、systemd、GStreamer、Mesa 等众多主流 C/C++ 项目所使用的构建系统。
 
 ## 触发场景

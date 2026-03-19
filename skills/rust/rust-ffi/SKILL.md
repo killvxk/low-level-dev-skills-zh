@@ -5,8 +5,7 @@ description: Rust FFI（外部函数接口）与 C 互操作技能。适用场�
 
 # Rust FFI
 
-## 目的
-
+## 用途
 引导 agent 使用 Rust 的外部函数接口（Foreign Function Interface）：使用 bindgen 从 Rust 调用 C、使用 cbindgen 将 Rust 导出到 C、编写安全包装器、通过 `build.rs` 链接库，以及构建 sys crate。
 
 ## 触发场景

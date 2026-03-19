@@ -5,8 +5,7 @@ description: Rust no_std 嵌入式与裸机开发技能。适用场景：编写 
 
 # Rust no_std
 
-## 目的
-
+## 用途
 引导 agent 进行 `#![no_std]` Rust 开发：`core` 和 `alloc` 相比 `std` 提供了什么、实现自定义全局分配器、嵌入式目标的 panic 处理器选择，以及在宿主机上测试 `no_std` crate 的策略。
 
 ## 触发场景

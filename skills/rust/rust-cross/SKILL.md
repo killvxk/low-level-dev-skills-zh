@@ -5,8 +5,7 @@ description: Rust 交叉编译技能。适用场景：为不同目标架构或�
 
 # Rust 交叉编译
 
-## 目的
-
+## 用途
 引导 agent 进行 Rust 交叉编译：添加 rustup 目标、使用 `cross` 进行基于 Docker 的封闭式交叉构建、使用 `cargo-zigbuild` 实现零配置交叉编译、配置 `.cargo/config.toml`，以及嵌入式裸机目标。
 
 ## 触发场景

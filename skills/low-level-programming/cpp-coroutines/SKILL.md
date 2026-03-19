@@ -5,12 +5,10 @@ description: 用于理解协程机制和调试的 C++20 协程技能。适用场
 
 # C++20 协程（Coroutines）
 
-## 目的
-
+## 用途
 指导代理学习 C++20 协程机制：`co_await`、`co_yield`、`co_return`、实现必要的 `promise_type`、理解协程帧内存布局、在 GDB 中调试已挂起的协程，以及减少帧分配开销。
 
-## 触发条件
-
+## 触发场景
 - "co_await、co_yield 和 co_return 是如何工作的？"
 - "如何为协程实现 promise_type？"
 - "协程如何挂起和恢复？"

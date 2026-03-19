@@ -5,8 +5,7 @@ description: C/C++ 项目的 Clang/LLVM 编译器技能。适用场景：使用 
 
 # Clang
 
-## 目的
-
+## 用途
 引导开发者掌握 Clang 特有功能：更优质的诊断、sanitizer 集成、优化备注、静态分析和 LLVM 工具链。涵盖与 GCC 的差异及 Apple/FreeBSD 的特殊注意事项。
 
 ## 触发场景

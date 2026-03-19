@@ -5,8 +5,7 @@ description: GCC 交叉编译技能，适用于嵌入式和多架构目标。适
 
 # Cross-GCC（GCC 交叉编译）
 
-## 目的
-
+## 用途
 引导开发者搭建和使用交叉编译 GCC 工具链：三元组、sysroot、pkg-config、基于 QEMU 的测试及常见失败模式。
 
 ## 触发场景

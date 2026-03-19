@@ -5,12 +5,10 @@ description: 用于嵌入式开发的 Zephyr RTOS 技能。适用场景：使用
 
 # Zephyr RTOS
 
-## 目的
-
+## 用途
 指导代理进行 Zephyr 应用程序开发：west 构建工作流、开发板配置、Kconfig 和 devicetree、Zephyr shell 和日志、用于主机测试的 native_sim 目标，以及使用 GDB 调试。
 
-## 触发条件
-
+## 触发场景
 - "如何用 west 构建 Zephyr 应用程序？"
 - "如何使用 Kconfig 配置 Zephyr？"
 - "如何在 Zephyr 中使用 devicetree overlay？"

@@ -5,8 +5,7 @@ description: C/C++ 项目的 GCC 编译器技能。适用场景：选择优化�
 
 # GCC
 
-## 目的
-
+## 用途
 引导开发者使用 GCC：标志选择、构建模式、警告分类、PGO、LTO 及常见错误模式。假设项目使用 GNU Make、CMake 或 shell 脚本。
 
 ## 触发场景

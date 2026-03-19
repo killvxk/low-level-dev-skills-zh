@@ -5,8 +5,7 @@ description: Rust 编译器技能，用于系统编程。适用场景：选择 R
 
 # rustc 基础
 
-## 目的
-
+## 用途
 指导代理使用 Rust 编译器：RUSTFLAGS、Cargo profile 配置、构建模式、MIR 和汇编检查、单态化（monomorphization）以及常见编译错误模式。
 
 ## 触发场景

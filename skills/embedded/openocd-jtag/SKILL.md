@@ -5,12 +5,10 @@ description: 用于嵌入式硬件调试的 OpenOCD 技能。适用场景：为 
 
 # OpenOCD / JTAG 调试
 
-## 目的
-
+## 用途
 指导代理配置 OpenOCD 以支持 JTAG 和 SWD 目标、向微控制器烧写固件、挂载 GDB 进行裸机调试、设置硬件监视点，以及配置 J-Link 和 CMSIS-DAP 适配器。
 
-## 触发条件
-
+## 触发场景
 - "如何使用 OpenOCD 将 GDB 连接到 MCU？"
 - "如何使用 OpenOCD 烧写固件？"
 - "如何在 OpenOCD 中配置 J-Link？"

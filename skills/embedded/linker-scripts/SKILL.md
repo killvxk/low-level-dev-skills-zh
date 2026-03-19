@@ -5,12 +5,10 @@ description: 适用于嵌入式裸机目标的链接脚本（Linker Script）技
 
 # 链接脚本（Linker Scripts）
 
-## 目的
-
+## 用途
 指导代理编写和修改面向嵌入式目标的 GNU ld 链接脚本：MEMORY 和 SECTIONS 命令、用于代码重定位的 VMA 与 LMA、启动时的 `.bss`/`.data` 初始化、将段放置到特定区域，以及使用 PROVIDE/KEEP/ALIGN 指令。
 
-## 触发条件
-
+## 触发场景
 - "我如何为 MCU 编写链接脚本？"
 - "我如何将函数放置到特定的 Flash/RAM 区域？"
 - "链接脚本中 VMA 和 LMA 的区别是什么？"

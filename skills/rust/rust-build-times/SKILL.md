@@ -5,8 +5,7 @@ description: Rust 编译时间优化技能，用于减少缓慢的编译速度�
 
 # Rust 编译时间优化
 
-## 目的
-
+## 用途
 引导 agent 诊断并改善 Rust 编译速度：使用 `cargo-timings` 进行构建分析、使用 sccache 缓存、使用 Cranelift 代码生成后端加速开发构建、拆分工作空间 crate、LTO 配置权衡，以及使用快速链接器（mold/lld）。
 
 ## 触发场景

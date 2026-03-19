@@ -5,8 +5,7 @@ description: C++ 模板技能，用于读懂模板错误和优化编译时间。
 
 # C++ 模板（Templates）
 
-## 目的
-
+## 用途
 引导开发者读懂并修复模板错误信息、使用 concept 作为更清晰的约束、理解 SFINAE 与 concept 的权衡，以及使用 Templight 分析模板实例化深度和编译时间。
 
 ## 触发场景

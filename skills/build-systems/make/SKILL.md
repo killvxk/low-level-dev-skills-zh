@@ -5,8 +5,7 @@ description: GNU Make 构建系统技能，适用于 C/C++ 项目。适用场景
 
 # GNU Make
 
-## 目的
-
+## 用途
 引导开发者掌握 C/C++ 项目的惯用 Makefile 模式：伪目标（phony target）、模式规则、自动依赖生成及常见构建惯例。
 
 ## 触发场景

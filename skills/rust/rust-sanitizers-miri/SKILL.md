@@ -5,8 +5,7 @@ description: Rust 检查器与 Miri 内存安全验证技能。适用场景：�
 
 # Rust 检查器与 Miri
 
-## 目的
-
+## 用途
 引导 agent 进行 Rust 运行时安全验证：通过 RUSTFLAGS 使用 ASan/TSan/MSan/UBSan、用 Miri 检测 unsafe 代码中的 UB（未定义行为），以及解读检查器报告。
 
 ## 触发场景

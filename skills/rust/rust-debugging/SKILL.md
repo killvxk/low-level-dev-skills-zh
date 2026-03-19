@@ -5,8 +5,7 @@ description: Rust 系统编程调试技能。适用场景：使用 GDB 或 LLDB 
 
 # Rust 调试
 
-## 目的
-
+## 用途
 引导 agent 调试 Rust 程序：带 Rust 美化打印（pretty-printers）的 GDB/LLDB、回溯配置、panic 分类、使用 tokio-console 调试异步，以及 `#[no_std]` 调试策略。
 
 ## 触发场景

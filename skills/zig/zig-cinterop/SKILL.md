@@ -5,8 +5,7 @@ description: Zig C 互操作技能。适用场景：从 Zig 调用 C、从 C 调
 
 # Zig C 互操作
 
-## 目的
-
+## 用途
 指导代理使用 Zig 的 C 互操作能力：用 `@cImport`/`@cInclude` 调用 C、用 translate-c 检查头文件、用 `extern struct` 和 `packed struct` 定义 ABI 兼容类型、将 Zig 导出给 C 使用，以及使用 `zig cc` 进行混合 C/Zig 构建。
 
 ## 触发场景

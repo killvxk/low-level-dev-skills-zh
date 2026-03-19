@@ -5,8 +5,7 @@ description: Zig comptime 技能，用于编译时求值和元编程。适用场
 
 # Zig comptime
 
-## 目的
-
+## 用途
 指导代理使用 Zig 的 `comptime` 系统：编译时函数求值、comptime 类型参数、通过 `anytype` 实现泛型、用 `@typeInfo` 进行类型反射，以及替代 C++ 模板和宏的元编程模式。
 
 ## 触发场景
