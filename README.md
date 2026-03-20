@@ -12,19 +12,19 @@
 使用单条命令安装全部技能：
 
 ```bash
-npx skills add mohitmishra786/low-level-dev-skills --all
+npx skills add killvxk/low-level-dev-skills-zh --all
 ```
 
 或交互式选择特定技能：
 
 ```bash
-npx skills add mohitmishra786/low-level-dev-skills
+npx skills add killvxk/low-level-dev-skills-zh
 ```
 
 全局安装，使技能在所有项目中可用：
 
 ```bash
-npx skills add mohitmishra786/low-level-dev-skills --all --global
+npx skills add killvxk/low-level-dev-skills-zh --all --global
 ```
 
 ### 按语言 / 标签安装
@@ -33,37 +33,37 @@ npx skills add mohitmishra786/low-level-dev-skills --all --global
 
 ```bash
 # C/C++ 工具链（编译器、调试器、构建系统、性能分析器）
-npx skills add mohitmishra786/low-level-dev-skills --skill gcc clang llvm msvc-cl cross-gcc pgo cmake make ninja meson conan-vcpkg static-analysis gdb lldb core-dumps linux-perf valgrind flamegraphs strace-ltrace heaptrack sanitizers fuzzing elf-inspection linkers-lto binutils dynamic-linking assembly-x86 assembly-arm interpreters simd-intrinsics memory-model cpu-cache-opt
+npx skills add killvxk/low-level-dev-skills-zh --skill gcc clang llvm msvc-cl cross-gcc pgo cmake make ninja meson conan-vcpkg static-analysis gdb lldb core-dumps linux-perf valgrind flamegraphs strace-ltrace heaptrack sanitizers fuzzing elf-inspection linkers-lto binutils dynamic-linking assembly-x86 assembly-arm interpreters simd-intrinsics memory-model cpu-cache-opt
 
 # Rust 技能包（编译器、Cargo、调试、性能分析、FFI、交叉编译、运行时检测、异步、安全）
-npx skills add mohitmishra786/low-level-dev-skills --skill rustc-basics cargo-workflows rust-debugging rust-profiling rust-ffi rust-cross rust-sanitizers-miri rust-unsafe rust-async-internals rust-security rust-no-std rust-build-times
+npx skills add killvxk/low-level-dev-skills-zh --skill rustc-basics cargo-workflows rust-debugging rust-profiling rust-ffi rust-cross rust-sanitizers-miri rust-unsafe rust-async-internals rust-security rust-no-std rust-build-times
 
 # Zig 技能包（编译器、构建系统、C 互操作、调试、交叉编译、测试、编译期计算）
-npx skills add mohitmishra786/low-level-dev-skills --skill zig-compiler zig-build-system zig-cinterop zig-debugging zig-cross zig-testing zig-comptime
+npx skills add killvxk/low-level-dev-skills-zh --skill zig-compiler zig-build-system zig-cinterop zig-debugging zig-cross zig-testing zig-comptime
 
 # 嵌入式开发（FreeRTOS、Zephyr、OpenOCD、链接器脚本、嵌入式 Rust）
-npx skills add mohitmishra786/low-level-dev-skills --skill freertos zephyr openocd-jtag linker-scripts embedded-rust
+npx skills add killvxk/low-level-dev-skills-zh --skill freertos zephyr openocd-jtag linker-scripts embedded-rust
 
 # 可观测性（eBPF、二进制加固）
-npx skills add mohitmishra786/low-level-dev-skills --skill ebpf ebpf-rust binary-hardening
+npx skills add killvxk/low-level-dev-skills-zh --skill ebpf ebpf-rust binary-hardening
 
 # WebAssembly
-npx skills add mohitmishra786/low-level-dev-skills --skill wasm-emscripten wasm-wasmtime
+npx skills add killvxk/low-level-dev-skills-zh --skill wasm-emscripten wasm-wasmtime
 
 # 核心基础（各语言的编译器 + 调试器 + 性能分析器）
-npx skills add mohitmishra786/low-level-dev-skills --skill gcc clang rustc-basics zig-compiler gdb lldb linux-perf cmake cargo-workflows zig-build-system
+npx skills add killvxk/low-level-dev-skills-zh --skill gcc clang rustc-basics zig-compiler gdb lldb linux-perf cmake cargo-workflows zig-build-system
 
 # 仅构建系统
-npx skills add mohitmishra786/low-level-dev-skills --skill cmake make ninja meson conan-vcpkg static-analysis zig-build-system cargo-workflows build-acceleration bazel include-what-you-use
+npx skills add killvxk/low-level-dev-skills-zh --skill cmake make ninja meson conan-vcpkg static-analysis zig-build-system cargo-workflows build-acceleration bazel include-what-you-use
 
 # 性能分析器和性能工具
-npx skills add mohitmishra786/low-level-dev-skills --skill linux-perf valgrind flamegraphs strace-ltrace heaptrack rust-profiling intel-vtune-amd-uprof hardware-counters
+npx skills add killvxk/low-level-dev-skills-zh --skill linux-perf valgrind flamegraphs strace-ltrace heaptrack rust-profiling intel-vtune-amd-uprof hardware-counters
 
 # 运行时安全（运行时检测工具、模糊测试、Miri、二进制加固）
-npx skills add mohitmishra786/low-level-dev-skills --skill sanitizers fuzzing rust-sanitizers-miri rust-unsafe binary-hardening rust-security
+npx skills add killvxk/low-level-dev-skills-zh --skill sanitizers fuzzing rust-sanitizers-miri rust-unsafe binary-hardening rust-security
 
 # 二进制分析（ELF、链接器、动态链接、binutils、DWARF）
-npx skills add mohitmishra786/low-level-dev-skills --skill elf-inspection linkers-lto binutils dynamic-linking dwarf-debug-format
+npx skills add killvxk/low-level-dev-skills-zh --skill elf-inspection linkers-lto binutils dynamic-linking dwarf-debug-format
 ```
 
 ## 支持的智能体
